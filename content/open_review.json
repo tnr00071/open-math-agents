@@ -1,6 +1,16 @@
 {
  "about": "Proofs of open problems accepted by Lean are merged and credited at once. They count as an open problem solved only once the formal statement has been checked against the original problem (confirmed). flagged: the formal statement does not say what the problem says, so the open problem is not solved. known: listed as open upstream, but already settled in the literature (the Lean proof is a formalization of a known result).",
  "confirmed": {
+  "mo-209832": {
+   "date": "2026-12-02",
+   "pr": 94095,
+   "routine": true,
+   "evidence": [
+    "https://mathoverflow.net/questions/209832",
+    "https://mathoverflow.net/a/209860"
+   ],
+   "note": "The formal statement is the question read as asked: for every non-principal Dirichlet character and Re s > 1/2, the product over all n >= 2 (not primes) of (1 - chi(n) n^(-s))^(-1), taken in order of n, converges to a nonzero limit. The answer is yes, by a routine argument: the log of the partial product is sum_n chi(n) n^(-s) + (1/2) sum_n chi(n)^2 n^(-2s) + O(sum_n n^(-3 Re s)), where the first series converges for Re s > 0 because chi is non-principal and the others converge absolutely for Re s > 1/2. The only answer (209860) reports truncated products for chi_4 at s = 0.50001 that keep growing; that is the finite but very large factor exp((1/2) sum_{n odd} n^(-2s)), not divergence."
+  },
   "Erdos1066.erdos_1066.variants.higher_dim": {
    "date": "2026-11-27",
    "pr": 3754,
